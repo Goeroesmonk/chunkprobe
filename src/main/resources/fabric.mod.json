@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkprobe",
+  "version": "${version}",
+  "name": "Chunk Probe",
+  "description": "Probes far chunks via block action packets (for servers you are authorized to test).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.chunkprobe.ChunkProbeClient"] },
+  "mixins": ["chunkprobe.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
